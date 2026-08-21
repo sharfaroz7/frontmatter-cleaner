@@ -3,13 +3,6 @@
 Quickly review and remove frontmatter (YAML) properties from the note you're
 currently viewing — without opening the YAML block and editing it by hand.
 
-## Why
-
-Notes accumulate stray frontmatter properties over time: leftovers from
-templates, one-off experiments, or fields you no longer use. Frontmatter
-Cleaner gives you a single tap-friendly list of the current note's properties
-so you can pick the ones to remove and delete them in one action.
-
 ## Usage
 
 1. Open the note you want to clean up.
@@ -26,13 +19,35 @@ so you can pick the ones to remove and delete them in one action.
 6. Select **Delete selected (n)** to remove those properties from the note's
    frontmatter, or **Cancel** to close without changes.
 
-Selection and deletion work the same way on desktop and mobile; rows use a
-44px minimum touch target so they're easy to tap accurately on iPhone.
+## Non-destructive deletion
+
+Instead of discarding removed properties, you can keep a record of them
+written into the note itself:
+
+1. In the modal, check **"Keep a record instead of just deleting"**.
+2. Choose a **format**:
+   - Markdown table
+   - `property: value`
+   - `property:: value` (Dataview inline field syntax)
+3. Choose a **location**:
+   - Top of note
+   - Bottom of note
+   - Under a heading — the heading text and level are configured once in the
+     plugin's settings tab, and the plugin creates that heading if it isn't
+     already in the note.
+
+Your last-used format and location are remembered as the new defaults. Go to
+Settings → Frontmatter Cleaner to set the heading text/level, or to have
+"Keep a record" pre-checked every time the modal opens.
+
+Both the property list and the record options work the same way on desktop
+and mobile; rows use a 44px minimum touch target so they're easy to tap
+accurately on iPhone.
 
 ## Notes
 
-- Deleting properties uses Obsidian's own `processFrontMatter` API, so the
-  rest of the frontmatter block keeps its existing formatting and order.
+- Frontmatter edits use Obsidian's own `processFrontMatter` API, so the rest
+  of the frontmatter block keeps its existing formatting and order.
 - If a note has no frontmatter, the modal tells you instead of showing an
   empty list.
 

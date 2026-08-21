@@ -1,9 +1,9 @@
 {
 	"id": "frontmatter-cleaner",
 	"name": "Frontmatter Cleaner",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"minAppVersion": "1.4.4",
-	"description": "View the current file's frontmatter properties in a tap-friendly modal and delete the ones you select.",
+	"description": "View the current file's frontmatter properties in a tap-friendly modal, delete the ones you select, and optionally keep a non-destructive record of what was removed.",
 	"author": "sharfaroz",
 	"authorUrl": "https://github.com/sharfaroz7",
 	"fundingUrl": "",

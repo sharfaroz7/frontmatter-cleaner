@@ -1,7 +1,7 @@
 {
 	"name": "frontmatter-cleaner",
-	"version": "1.1.0",
-	"description": "Obsidian plugin: view and delete frontmatter properties of the current file from a modal.",
+	"version": "1.2.0",
+	"description": "Obsidian plugin: view and delete frontmatter properties of the current file from a modal, with an optional non-destructive record of what was removed.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",
