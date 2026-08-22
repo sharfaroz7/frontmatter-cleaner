@@ -51,17 +51,6 @@ accurately on iPhone.
 - If a note has no frontmatter, the modal tells you instead of showing an
   empty list.
 
-## Development
-
-```bash
-npm install
-npm run dev    # watches main.ts and rebuilds main.js on change
-npm run build  # production build
-```
-
-To test locally, copy `main.js`, `manifest.json`, and `styles.css` into
-`<vault>/.obsidian/plugins/frontmatter-cleaner/` in a development vault, then
-enable the plugin from Settings → Community plugins.
 
 ## License
 
