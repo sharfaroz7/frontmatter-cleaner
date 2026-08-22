@@ -77,7 +77,7 @@
 	align-items: center;
 	gap: 12px;
 	padding: 10px 12px;
-	min-height: 44px; /* comfortable tap target on iPhone */
+	min-height: 44px;
 	border-radius: 8px;
 	cursor: pointer;
 	background: var(--background-secondary);
@@ -104,8 +104,6 @@
 	width: 20px;
 	height: 20px;
 	cursor: pointer;
-	/* The row click handler owns the toggle so the whole row (not just the
-	   checkbox hitbox) is clickable; this avoids a double-toggle on tap. */
 	pointer-events: none;
 }
 

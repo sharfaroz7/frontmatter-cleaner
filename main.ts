@@ -81,7 +81,7 @@ class FrontmatterCleanerSettingTab extends PluginSettingTab {
 		const { containerEl } = this;
 		containerEl.empty();
 
-		containerEl.createEl("h3", { text: "Non-destructive deletion" });
+		new Setting(containerEl).setName("Non-destructive deletion").setHeading();
 		containerEl.createEl("p", {
 			text: "When enabled from the cleaner modal, deleted properties are written into the note's body instead of being discarded.",
 			cls: "setting-item-description",
